@@ -19,7 +19,7 @@ from telegram.ext import (
 # ============================================================
 # CONFIGURATION — preserved from the existing project
 # ============================================================
-BOT_TOKEN = "8802749033:AAFNzsQHIgMKJEKuInmKr-NZO6Kzz-tXqZo"  # Set your BotFather token here; no environment variable is used.
+BOT_TOKEN = ""  # Set your BotFather token here; no environment variable is used.
 ADMIN_ID = 8239453740
 DB_FILE = "bot.sqlite"
 
@@ -37,7 +37,7 @@ LIFETIME_DAYS = 36500
 def set_manual_state(context, state):
     context.user_data["_manual_state"] = state
 
-def clear_manual_state(context):
+def clear_8802749033:AAHSYLPlvmd0txFHi2vxTHpATORI6Tn-KAomanual_state(context):
     context.user_data.pop("_manual_state", None)
 
 
