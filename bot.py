@@ -19,7 +19,7 @@ from telegram.ext import (
 # ============================================================
 # CONFIGURATION — preserved from the existing project
 # ============================================================
-BOT_TOKEN = ""  # Set your BotFather token here; no environment variable is used.
+BOT_TOKEN = "8802749033:AAG1LUzk5C2Vxg6nRiO7MYlkGHLZSWEibAU"  # Set your BotFather token here; no environment variable is used.
 ADMIN_ID = 8239453740
 DB_FILE = "bot.sqlite"
 
